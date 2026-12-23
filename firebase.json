@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "source": ".",
+    "codebase": "console-reports",
+    "ignore": ["node_modules", ".git", "test", "coverage", "*.log"],
+    "predeploy": ["pnpm build"]
+  }
+}

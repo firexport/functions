@@ -1,0 +1,13 @@
+node_modules/
+lib/
+coverage/
+*.log
+
+# Which Firebase project to deploy to, and its values.
+.firebaserc
+.firebase/
+.env
+.env.*
+.secret.local
+
+.DS_Store
