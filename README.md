@@ -49,6 +49,8 @@ Deny all client access to `consoleMisses`, `consoleMisses_dev` and `consoleMissM
 
 `firebase.json` names the codebase `console-reports`. A deployment only touches the functions of its own codebase, so other functions in the same project are left alone.
 
+No source file imports `@google-cloud/functions-framework`. It is in `package.json` because Google's build requires it in projects that use pnpm.
+
 ## Contributing
 
 Issues and pull requests are welcome, in English. Please report security problems as described in the extension's [SECURITY.md](https://github.com/firexport/firexport/blob/main/SECURITY.md), not in a public issue.
